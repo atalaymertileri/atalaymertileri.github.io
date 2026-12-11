@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atalay Mert Ileri — University of Oxford</title>
+  <meta name="description" content="Personal academic website of Dr. Atalay Mert Ileri, Senior Research Associate in Computer Science at the University of Oxford. Research in formal verification, programming languages, systems security, and distributed quantum computing." />
+  <meta name="google-site-verification" content="2UtoSVZDo-YpUaYERGENWFU9XWC8nLKPgjdEcLSpdd8" />
+  <link rel="canonical" href="https://atalaymertileri.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Atalay Mert Ileri — University of Oxford" />
+  <meta property="og:description" content="Senior Research Associate at the University of Oxford (Ph.D., MIT). Formally verified foundations for safe, confidential distributed and quantum systems." />
+  <meta property="og:url" content="https://atalaymertileri.github.io/" />
+  <meta property="og:image" content="https://atalaymertileri.github.io/images/profile-picture.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+  <link rel="shortcut icon" href="./images/favicon.ico" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <!-- Zero-FOUC Theme Bootstrap -->
+  <script>
+    try {
+      const t = localStorage.getItem('theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    } catch (_) {}
+  </script>
+
+  <link rel="stylesheet" href="./assets/css/main.css" />
+
+  <!-- Structured Academic Profile Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Atalay Mert Ileri",
+    "honorificPrefix": "Dr.",
+    "jobTitle": "Senior Research Associate",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Department of Computer Science, University of Oxford",
+      "url": "https://www.cs.ox.ac.uk/"
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Massachusetts Institute of Technology" },
+      { "@type": "CollegeOrUniversity", "name": "Bilkent University" }
+    ],
+    "email": "mailto:atalay.ileri@cs.ox.ac.uk",
+    "url": "https://atalaymertileri.github.io/",
+    "image": "https://atalaymertileri.github.io/images/profile-picture.jpg",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=yFBlI9EAAAAJ&hl=en",
+      "https://dblp.org/pid/139/0607.html",
+      "https://orcid.org/0009-0002-3610-4963",
+      "https://www.semanticscholar.org/author/Atalay-Mert-Ileri/2301460",
+      "https://github.com/pseudohuman92",
+      "https://github.com/Atalay-Ileri",
+      "https://www.linkedin.com/in/atalay-mert-ileri/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sr-only" aria-live="polite" data-live-status></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="./">
+        <span class="brand-monogram" aria-hidden="true">AI</span>
+        <span>Atalay Mert Ileri</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav class="site-nav" aria-label="Primary navigation" data-site-nav>
+          <a href="./" aria-current="page">About</a>
+          <a href="./research/">Research</a>
+          <a href="./publications/">Publications</a>
+          <a href="./teaching/">Teaching</a>
+          <a href="./cv/">CV</a>
+        </nav>
+
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Hero / Bio -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Formal Verification · Type Systems · Quantum &amp; Systems Security</span>
+        </div>
+
+        <h1 id="hero-heading" class="hero-name">Atalay Mert Ileri</h1>
+        <p class="hero-affiliation">
+          Senior Research Associate · University of Oxford<br />
+          <span>Department of Computer Science · Oxford, United Kingdom · he/him</span>
+        </p>
+
+        <div class="hero-bio">
+          <p>
+            I am a Senior Research Associate (Postdoctoral Fellow) working on concurrent, distributed, and quantum programming at the <strong>University of Oxford</strong>. My research develops mathematical specifications, behavioural type systems, and verification abstractions in <strong>Rocq</strong> (formerly Coq) that make subtle confidentiality, safety, and correctness properties tractable to prove and preserve down to executable implementations.
+          </p>
+          <p>
+            At Oxford, I work with <a href="https://www.cs.ox.ac.uk/people/nobuko.yoshida/" target="_blank" rel="noopener">Prof. Nobuko Yoshida</a> in the <a href="https://mrg.cs.ox.ac.uk/" target="_blank" rel="noopener">Mobility Reading Group</a> on multiparty session types for distributed quantum computing. Previously, I was a Postdoctoral Fellow at <strong>Kansas State University</strong> working with <a href="https://www.cs.ksu.edu/about/people/faculty/mcginty/" target="_blank" rel="noopener">Prof. Hande Küçük McGinty</a> in the <a href="https://www.koncordantlab.com/" target="_blank" rel="noopener">Koncordant Lab</a>, where I initiated formal verification of deductive reasoning for knowledge graphs and neurosymbolic AI.
+          </p>
+          <p>
+            I received my <strong>Ph.D. in Computer Science</strong> (2023) from the <strong>Massachusetts Institute of Technology</strong>, advised by <a href="https://people.csail.mit.edu/nickolai/" target="_blank" rel="noopener">Prof. Nickolai Zeldovich</a> and <a href="https://people.csail.mit.edu/kaashoek/" target="_blank" rel="noopener">Prof. M. Frans Kaashoek</a> in the <a href="https://pdos.csail.mit.edu/" target="_blank" rel="noopener">PDOS group</a>, where I investigated machine-checked confidentiality guarantees for crash-safe storage systems under nondeterminism. Earlier, I earned my M.Sc. at MIT with Prof. Silvio Micali and my B.S. in Computer Engineering at Bilkent University with Prof. Can Alkan.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./files/Atalay_Mert_Ileri_CV.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+            </svg>
+            Download CV (PDF)
+          </a>
+          <a class="btn btn-secondary" href="./publications/">
+            View Publications (15)
+          </a>
+          <a class="btn btn-secondary" href="mailto:atalay.ileri@cs.ox.ac.uk">
+            Email Me
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-aside" aria-label="Portrait and academic profiles">
+        <div class="portrait-frame">
+          <picture>
+            <source srcset="./images/profile-picture.webp" type="image/webp" />
+            <img
+              src="./images/profile-picture.jpg"
+              alt="Portrait of Dr. Atalay Mert Ileri"
+              width="800"
+              height="918"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
+        </div>
+
+        <div class="profile-links-card">
+          <div class="profile-links-title">Academic Profiles</div>
+          <div class="profile-links-grid">
+            <a class="profile-link" href="https://scholar.google.com/citations?user=yFBlI9EAAAAJ&hl=en" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+              Google Scholar
+            </a>
+            <a class="profile-link" href="https://dblp.org/pid/139/0607.html" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              DBLP
+            </a>
+            <a class="profile-link" href="https://orcid.org/0009-0002-3610-4963" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 10v6M8 7.5v.01M12 10h2.2a2.8 2.8 0 0 1 0 5.6H12V10z"/></svg>
+              ORCID
+            </a>
+            <a class="profile-link" href="https://www.semanticscholar.org/author/Atalay-Mert-Ileri/2301460" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 9l10 6 10-6-10-6z"/><path d="m2 15 10 6 10-6"/></svg>
+              Semantic Scholar
+            </a>
+            <a class="profile-link" href="https://github.com/pseudohuman92" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              GitHub
+            </a>
+            <a class="profile-link" href="https://www.linkedin.com/in/atalay-mert-ileri/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Research Pillars -->
+    <section class="section" aria-labelledby="focus-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Research Agenda</span>
+          <h2 id="focus-heading" class="section-title">Core Research Directions</h2>
+        </div>
+        <a class="section-link" href="./research/">Explore full research program &rarr;</a>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="card">
+          <span class="pillar-num">01 / QUANTUM &amp; TYPES</span>
+          <h3>Distributed Quantum Programming</h3>
+          <p>
+            Designing mechanised quantum process calculi and multiparty session type systems (<strong>QuEST</strong>) to guarantee deadlock-freedom, liveness, unique qubit ownership, and register safety across quantum–classical networks.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Multiparty Session Types</span>
+            <span class="tag">Rocq</span>
+            <span class="tag">NetQASM</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="pillar-num">02 / SYSTEMS SECURITY</span>
+          <h3>Storage Confidentiality Under Nondeterminism</h3>
+          <p>
+            Creating modular proof abstractions—<strong>DiskSec</strong> sealed blocks and <strong>RDNI</strong> oracle refinement (<strong>ConFrm</strong>)—to establish machine-checked confidentiality for crash-safe executable file systems.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Hyperproperties</span>
+            <span class="tag">SFSCQ &amp; ConFs</span>
+            <span class="tag">Crash Safety</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="pillar-num">03 / VERIFIED AI &amp; LOGIC</span>
+          <h3>Formally Verified Deductive Reasoning</h3>
+          <p>
+            Bringing machine-checked soundness and completeness to semantic web and neurosymbolic reasoning via <strong>VEL</strong>, the first verified &#x2130;&#x2112;<sup>++</sup> (OWL2&nbsp;EL) reasoner extracted from Rocq to executable OCaml.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Description Logics</span>
+            <span class="tag">OWL2 EL</span>
+            <span class="tag">OCaml Extraction</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected Publications -->
+    <section class="section" aria-labelledby="selected-pubs-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Selected Works</span>
+          <h2 id="selected-pubs-heading" class="section-title">Selected Publications</h2>
+        </div>
+        <a class="section-link" href="./publications/">All 15 publications &rarr;</a>
+      </div>
+
+      <div class="pub-list">
+        <article class="pub-card">
+          <div class="pub-meta-top">
+            <span class="badge badge-venue">Under Submission · 2026</span>
+            <span class="badge badge-selected">Selected</span>
+          </div>
+          <h3 class="pub-title">QuEST: Quantum Enhanced Multiparty Session Types</h3>
+          <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Nobuko Yoshida, Angela Bao, and Tadayoshi Kamegai</p>
+          <p class="pub-venue">Manuscript under submission (2026); available upon request.</p>
+          <p class="pub-note">
+            First Rocq mechanisation of a quantum process calculus and multiparty session type system, mechanising coinductive projection with full merging and verifying five quantum protocols including quantum gate teleportation.
+          </p>
+          <div class="pub-links">
+            <a class="pill-link" href="./publications/#quest">Details &amp; BibTeX</a>
+            <a class="pill-link" href="mailto:atalay.ileri@cs.ox.ac.uk?subject=Manuscript%20request%3A%20QuEST">Request Manuscript</a>
+          </div>
+        </article>
+
+        <article class="pub-card">
+          <div class="pub-meta-top">
+            <span class="badge badge-venue">arXiv · ISWC 2024</span>
+            <span class="badge badge-selected">Selected</span>
+          </div>
+          <h3 class="pub-title">VEL: A Formally Verified Reasoner for OWL2 EL Profile</h3>
+          <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Nalen Rangarajan, Jack Cannell, and Hande McGinty</p>
+          <p class="pub-venue">arXiv:2412.08739 (2024) · Poster presented at ISWC 2024.</p>
+          <p class="pub-note">
+            First formally verified reasoner for &#x2130;&#x2112;<sup>++</sup> description logic extracted from Rocq to OCaml, identifying and correcting two errors in an established completeness proof.
+          </p>
+          <div class="pub-links">
+            <a class="pill-link" href="https://arxiv.org/abs/2412.08739" target="_blank" rel="noopener">arXiv:2412.08739</a>
+            <a class="pill-link" href="https://ceur-ws.org/Vol-3828/paper22.pdf" target="_blank" rel="noopener">ISWC Poster PDF</a>
+            <a class="pill-link" href="./publications/#vel">Details &amp; BibTeX</a>
+          </div>
+        </article>
+
+        <article class="pub-card">
+          <div class="pub-meta-top">
+            <span class="badge badge-venue">IEEE CSF 2024</span>
+            <span class="badge badge-selected">Selected</span>
+          </div>
+          <h3 class="pub-title">Probability from Possibility: Probabilistic Confidentiality for Storage Systems Under Nondeterminism</h3>
+          <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Nickolai Zeldovich, Adam Chlipala, and Frans Kaashoek</p>
+          <p class="pub-venue">Proceedings of the 37th IEEE Computer Security Foundations Symposium (CSF), pp. 96–111, 2024.</p>
+          <p class="pub-note">
+            Introduces Relatively Deterministic Noninfluence (RDNI), the ConFrm Rocq framework with oracle refinement, and ConFs, the first crash-safe file system verified under termination-insensitive RDNI.
+          </p>
+          <div class="pub-links">
+            <a class="pill-link" href="https://ieeexplore.ieee.org/document/10664216" target="_blank" rel="noopener">IEEE Xplore</a>
+            <a class="pill-link" href="https://doi.org/10.1109/CSF61375.2024.00041" target="_blank" rel="noopener">DOI</a>
+            <a class="pill-link" href="https://github.com/Atalay-Ileri/ConFrm" target="_blank" rel="noopener">Code (ConFrm)</a>
+            <a class="pill-link" href="./publications/#confrm">Abstract &amp; BibTeX</a>
+          </div>
+        </article>
+
+        <article class="pub-card">
+          <div class="pub-meta-top">
+            <span class="badge badge-venue">USENIX OSDI 2018</span>
+            <span class="badge badge-selected">Selected</span>
+          </div>
+          <h3 class="pub-title">Proving Confidentiality in a File System Using DiskSec</h3>
+          <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Tej Chajed, Adam Chlipala, Frans Kaashoek, and Nickolai Zeldovich</p>
+          <p class="pub-venue">Proceedings of the 13th USENIX Symposium on Operating Systems Design and Implementation (OSDI), pp. 323–338, 2018.</p>
+          <p class="pub-note">
+            Introduces DiskSec sealed blocks and SFSCQ, the first crash-safe executable file system with machine-checked confidentiality proofs (only 1,900 lines of confidentiality reasoning atop 35,000 lines of DFSCQ proofs).
+          </p>
+          <div class="pub-links">
+            <a class="pill-link" href="https://www.usenix.org/conference/osdi18/presentation/ileri" target="_blank" rel="noopener">USENIX OSDI</a>
+            <a class="pill-link" href="https://github.com/mit-pdos/fscq/tree/security" target="_blank" rel="noopener">Code (SFSCQ)</a>
+            <a class="pill-link" href="./publications/#osdi18">Details &amp; BibTeX</a>
+          </div>
+        </article>
+
+        <article class="pub-card">
+          <div class="pub-meta-top">
+            <span class="badge badge-venue">ACM SOSP 2017</span>
+            <span class="badge badge-selected">Selected</span>
+          </div>
+          <h3 class="pub-title">Verifying a High-Performance Crash-Safe File System Using a Tree Specification</h3>
+          <p class="pub-authors">Haogang Chen, Tej Chajed, Alex Konradi, Stephanie Wang, <span class="me">Atalay Mert Ileri</span>, Adam Chlipala, M. Frans Kaashoek, and Nickolai Zeldovich</p>
+          <p class="pub-venue">Proceedings of the 26th ACM Symposium on Operating Systems Principles (SOSP), pp. 270–286, 2017.</p>
+          <p class="pub-note">
+            Presents DFSCQ and tree-sequence metadata-prefix specifications for formally verifying high-performance, crash-safe file system optimizations.
+          </p>
+          <div class="pub-links">
+            <a class="pill-link" href="https://doi.org/10.1145/3132747.3132776" target="_blank" rel="noopener">ACM DOI</a>
+            <a class="pill-link" href="https://pdos.csail.mit.edu/fscq.html" target="_blank" rel="noopener">Project Page</a>
+            <a class="pill-link" href="https://github.com/mit-pdos/fscq" target="_blank" rel="noopener">Code (FSCQ)</a>
+            <a class="pill-link" href="./publications/#sosp17">Details &amp; BibTeX</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- News & Academic Service -->
+    <section class="section" aria-labelledby="news-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Updates &amp; Service</span>
+          <h2 id="news-heading" class="section-title">Recent Milestones</h2>
+        </div>
+        <a class="section-link" href="./teaching/">Teaching, mentoring &amp; talks &rarr;</a>
+      </div>
+
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">2026</span>
+          <span class="news-text">Serving on the Program Committee for the <strong>European Conference on Object-Oriented Programming (ECOOP 2026)</strong>.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026</span>
+          <span class="news-text">Submitted first-author manuscript <strong>QuEST: Quantum Enhanced Multiparty Session Types</strong> (with Nobuko Yoshida, Angela Bao, and Tadayoshi Kamegai).</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">Oct 2025</span>
+          <span class="news-text">Released preprint <em>Flavonoid Fusion: Creating a Knowledge Graph to Unveil the Interplay Between Food and Health</em> (<a href="https://arxiv.org/abs/2510.06433" target="_blank" rel="noopener">arXiv:2510.06433</a>).</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2025</span>
+          <span class="news-text">Served as a Grant Review Committee Member for the <strong>National Science Foundation (NSF)</strong>.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">Jan 2025</span>
+          <span class="news-text">Joined the Department of Computer Science, <strong>University of Oxford</strong> as a Senior Research Associate with Prof. Nobuko Yoshida.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">Nov 2024</span>
+          <span class="news-text">Presented <strong>VEL</strong>, a formally verified &#x2130;&#x2112;<sup>++</sup> reasoner, at the <strong>International Semantic Web Conference (ISWC 2024)</strong> and released the full preprint (<a href="https://arxiv.org/abs/2412.08739" target="_blank" rel="noopener">arXiv:2412.08739</a>).</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">Jul 2024</span>
+          <span class="news-text">Presented <em>Probability from Possibility</em> at the <strong>37th IEEE Computer Security Foundations Symposium (CSF 2024)</strong>.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="contact-panel">
+        <div>
+          <span class="section-kicker">Get in Touch</span>
+          <h2 id="contact-heading" class="section-title" style="margin-bottom: 0.65rem;">Contact &amp; Collaboration</h2>
+          <p>
+            I welcome inquiries about formal verification, type systems, systems security, and distributed quantum computing, as well as potential research collaborations and student mentoring opportunities.
+          </p>
+        </div>
+
+        <div class="contact-meta">
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            <div class="email-copy-inline">
+              <a href="mailto:atalay.ileri@cs.ox.ac.uk">atalay.ileri@cs.ox.ac.uk</a>
+              <button type="button" class="btn btn-ghost" data-copy-text="atalay.ileri@cs.ox.ac.uk">
+                <span data-copy-label>Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>
+              Room 366a, Wolfson Building<br />
+              Department of Computer Science, University of Oxford<br />
+              Parks Road, Oxford, OX1 3QD, United Kingdom
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Atalay Mert Ileri · Oxford, United Kingdom</span>
+      <div class="footer-links">
+        <a href="mailto:atalay.ileri@cs.ox.ac.uk">Email</a>
+        <a href="https://scholar.google.com/citations?user=yFBlI9EAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://dblp.org/pid/139/0607.html" target="_blank" rel="noopener">DBLP</a>
+        <a href="https://orcid.org/0009-0002-3610-4963" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://github.com/pseudohuman92" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/atalay-mert-ileri/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

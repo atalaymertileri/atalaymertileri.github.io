@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atalaymertileri.github.io/sitemap.xml

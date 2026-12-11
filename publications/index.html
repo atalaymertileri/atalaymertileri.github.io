@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Publications — Atalay Mert Ileri</title>
+  <meta name="description" content="Complete publications list of Dr. Atalay Mert Ileri: 7 peer-reviewed conference and journal papers (CSF, OSDI, SOSP, ITCS, Genome Research, TCS, CPM), 1 manuscript under submission, 5 preprints, 1 refereed poster, and Ph.D. dissertation." />
+  <link rel="canonical" href="https://atalaymertileri.github.io/publications/" />
+
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="shortcut icon" href="../images/favicon.ico" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <script>
+    try {
+      const t = localStorage.getItem('theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    } catch (_) {}
+  </script>
+
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sr-only" aria-live="polite" data-live-status></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="../">
+        <span class="brand-monogram" aria-hidden="true">AI</span>
+        <span>Atalay Mert Ileri</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav class="site-nav" aria-label="Primary navigation" data-site-nav>
+          <a href="../">About</a>
+          <a href="../research/">Research</a>
+          <a href="../publications/" aria-current="page">Publications</a>
+          <a href="../teaching/">Teaching</a>
+          <a href="../cv/">CV</a>
+        </nav>
+
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <header class="page-header">
+      <div class="page-header-row">
+        <div>
+          <span class="section-kicker">Bibliography · 15 Works</span>
+          <h1 class="page-title">Publications</h1>
+          <p class="page-lead">
+            7 peer-reviewed conference and journal papers (including SOSP, OSDI, CSF, and ITCS), 1 manuscript under submission, 5 preprints, 1 refereed poster, and 1 doctoral dissertation. Also indexed on
+            <a href="https://scholar.google.com/citations?user=yFBlI9EAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>,
+            <a href="https://dblp.org/pid/139/0607.html" target="_blank" rel="noopener">DBLP</a>, and
+            <a href="https://orcid.org/0009-0002-3610-4963" target="_blank" rel="noopener">ORCID</a>.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Filter & Search Controls -->
+    <section class="filter-panel" aria-label="Filter publications">
+      <div class="filter-row">
+        <span class="filter-label">Category</span>
+        <div class="filter-pills" role="group" aria-label="Filter by publication category">
+          <button type="button" class="filter-btn" data-filter-category="all" aria-pressed="true">All <span class="count">15</span></button>
+          <button type="button" class="filter-btn" data-filter-category="selected" aria-pressed="false">Selected <span class="count">5</span></button>
+          <button type="button" class="filter-btn" data-filter-category="peer-reviewed" aria-pressed="false">Conference &amp; Journal <span class="count">7</span></button>
+          <button type="button" class="filter-btn" data-filter-category="submission" aria-pressed="false">Under Submission <span class="count">1</span></button>
+          <button type="button" class="filter-btn" data-filter-category="preprint" aria-pressed="false">Preprints <span class="count">5</span></button>
+          <button type="button" class="filter-btn" data-filter-category="poster" aria-pressed="false">Posters <span class="count">1</span></button>
+          <button type="button" class="filter-btn" data-filter-category="dissertation" aria-pressed="false">Dissertation <span class="count">1</span></button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <span class="filter-label">Topic</span>
+        <div class="filter-pills" role="group" aria-label="Filter by research topic">
+          <button type="button" class="filter-btn" data-filter-topic="all" aria-pressed="true">All Topics</button>
+          <button type="button" class="filter-btn" data-filter-topic="quantum" aria-pressed="false">Quantum &amp; Types</button>
+          <button type="button" class="filter-btn" data-filter-topic="systems-security" aria-pressed="false">Systems &amp; Security</button>
+          <button type="button" class="filter-btn" data-filter-topic="logic-kg" aria-pressed="false">Formal Logic &amp; KG</button>
+          <button type="button" class="filter-btn" data-filter-topic="theory" aria-pressed="false">Theory &amp; Algorithms</button>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <label for="pub-search" class="sr-only">Search publications</label>
+          <input id="pub-search" type="search" class="search-input" data-pub-search placeholder="Search by title, co-author, venue, or year..." />
+        </div>
+        <span class="search-status" data-pub-status aria-live="polite">Showing 15 of 15 works</span>
+      </div>
+    </section>
+
+    <div data-pub-directory>
+      <!-- 1. Peer-Reviewed Conference & Journal Papers -->
+      <section class="pub-group" data-pub-group aria-labelledby="group-peer-reviewed">
+        <h2 id="group-peer-reviewed" class="pub-group-title">
+          <span>Peer-Reviewed Conference &amp; Journal Papers</span>
+          <span class="pub-group-count" data-group-count>7 works</span>
+        </h2>
+
+        <div class="pub-list">
+          <!-- CSF 2024 -->
+          <article id="confrm" class="pub-card" data-pub-card data-category="peer-reviewed" data-selected="true" data-topics="systems-security">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">IEEE CSF 2024</span>
+              <span class="badge badge-selected">Selected</span>
+              <span class="badge badge-subtle">Conference</span>
+            </div>
+            <h3 class="pub-title">Probability from Possibility: Probabilistic Confidentiality for Storage Systems Under Nondeterminism</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Nickolai Zeldovich, Adam Chlipala, and Frans Kaashoek</p>
+            <p class="pub-venue">Proceedings of the 37th IEEE Computer Security Foundations Symposium (CSF), pp. 96–111, 2024.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://ieeexplore.ieee.org/document/10664216" target="_blank" rel="noopener">IEEE Xplore</a>
+              <a class="pill-link" href="https://doi.org/10.1109/CSF61375.2024.00041" target="_blank" rel="noopener">DOI</a>
+              <a class="pill-link" href="https://github.com/Atalay-Ileri/ConFrm" target="_blank" rel="noopener">Code (ConFrm)</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>Abstract</summary>
+                <div class="pub-details-body">
+                  <p>
+                    Nondeterminism, such as system crashes, poses an important challenge to the security of storage systems by making leakages possible through secret-dependent result probabilities. This paper proposes a new possibilistic confidentiality specification prohibiting such probabilistic leakages. Our specification is preserved under simulation to enable modularity and is sequentially compositional. We implemented our specification in a framework that contains structures to implement storage systems and prove their confidentiality in a modular fashion. On top of our framework, we implemented the first crash-safe file system with a termination-insensitive version of our specification and machine-checkable confidentiality proofs. Our evaluation shows that proving confidentiality incurs 9.2&times; proof overhead per line of implementation code. Both our framework and file system are implemented in Coq and extracted to Haskell to obtain an executable artifact.
+                  </p>
+                </div>
+              </details>
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-csf24"><span data-copy-label>Copy</span></button>
+<pre id="bib-csf24" class="bibtex-pre">@inproceedings{ileri2024probability,
+  author    = {Ileri, Atalay Mert and Zeldovich, Nickolai and Chlipala, Adam and Kaashoek, Frans},
+  title     = {Probability from Possibility: Probabilistic Confidentiality for Storage Systems Under Nondeterminism},
+  booktitle = {Proceedings of the 37th IEEE Computer Security Foundations Symposium (CSF)},
+  year      = {2024},
+  pages     = {96--111},
+  doi       = {10.1109/CSF61375.2024.00041}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- OSDI 2018 -->
+          <article id="osdi18" class="pub-card" data-pub-card data-category="peer-reviewed" data-selected="true" data-topics="systems-security">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">USENIX OSDI 2018</span>
+              <span class="badge badge-selected">Selected</span>
+              <span class="badge badge-subtle">Conference</span>
+            </div>
+            <h3 class="pub-title">Proving Confidentiality in a File System Using DiskSec</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Tej Chajed, Adam Chlipala, Frans Kaashoek, and Nickolai Zeldovich</p>
+            <p class="pub-venue">Proceedings of the 13th USENIX Symposium on Operating Systems Design and Implementation (OSDI), pp. 323–338, 2018.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://www.usenix.org/conference/osdi18/presentation/ileri" target="_blank" rel="noopener">USENIX OSDI</a>
+              <a class="pill-link" href="https://github.com/mit-pdos/fscq/tree/security" target="_blank" rel="noopener">Code (SFSCQ)</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>Summary</summary>
+                <div class="pub-details-body">
+                  <p>
+                    Introduces <strong>DiskSec</strong>, a Coq/Rocq proof framework built around <em>sealed blocks</em> that reduces relational confidentiality reasoning to single-execution trace properties while separating security reasoning from functional correctness. Using DiskSec, we extended DFSCQ into <strong>SFSCQ</strong>, the first crash-safe executable file system (extracted to Haskell and run via FUSE) with machine-checked multi-user confidentiality proofs—requiring only 1,900 lines of confidentiality proofs atop 35,000 lines of functional correctness proofs.
+                  </p>
+                </div>
+              </details>
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-osdi18"><span data-copy-label>Copy</span></button>
+<pre id="bib-osdi18" class="bibtex-pre">@inproceedings{ileri2018proving,
+  author    = {Ileri, Atalay Mert and Chajed, Tej and Chlipala, Adam and Kaashoek, Frans and Zeldovich, Nickolai},
+  title     = {Proving Confidentiality in a File System Using {DiskSec}},
+  booktitle = {Proceedings of the 13th USENIX Symposium on Operating Systems Design and Implementation (OSDI)},
+  year      = {2018},
+  pages     = {323--338},
+  url       = {https://www.usenix.org/conference/osdi18/presentation/ileri}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Genome Research 2018 -->
+          <article id="genome18" class="pub-card" data-pub-card data-category="peer-reviewed" data-selected="false" data-topics="systems-security">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">Genome Research 2018</span>
+              <span class="badge badge-subtle">Journal</span>
+            </div>
+            <h3 class="pub-title">Realizing the Potential of Blockchain Technologies in Genomics</h3>
+            <p class="pub-authors">Halil Ibrahim Ozercan, <span class="me">Atalay Mert Ileri</span>, Erman Ayday, and Can Alkan</p>
+            <p class="pub-venue">Genome Research, 28(9), pp. 1255–1263, 2018.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://doi.org/10.1101/gr.207464.116" target="_blank" rel="noopener">DOI</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-genome18"><span data-copy-label>Copy</span></button>
+<pre id="bib-genome18" class="bibtex-pre">@article{ozercan2018realizing,
+  author  = {Ozercan, Halil Ibrahim and Ileri, Atalay Mert and Ayday, Erman and Alkan, Can},
+  title   = {Realizing the Potential of Blockchain Technologies in Genomics},
+  journal = {Genome Research},
+  volume  = {28},
+  number  = {9},
+  pages   = {1255--1263},
+  year    = {2018},
+  doi     = {10.1101/gr.207464.116}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- SOSP 2017 -->
+          <article id="sosp17" class="pub-card" data-pub-card data-category="peer-reviewed" data-selected="true" data-topics="systems-security">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">ACM SOSP 2017</span>
+              <span class="badge badge-selected">Selected</span>
+              <span class="badge badge-subtle">Conference</span>
+            </div>
+            <h3 class="pub-title">Verifying a High-Performance Crash-Safe File System Using a Tree Specification</h3>
+            <p class="pub-authors">Haogang Chen, Tej Chajed, Alex Konradi, Stephanie Wang, <span class="me">Atalay Mert Ileri</span>, Adam Chlipala, M. Frans Kaashoek, and Nickolai Zeldovich</p>
+            <p class="pub-venue">Proceedings of the 26th ACM Symposium on Operating Systems Principles (SOSP), pp. 270–286, 2017.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://doi.org/10.1145/3132747.3132776" target="_blank" rel="noopener">ACM DOI</a>
+              <a class="pill-link" href="https://pdos.csail.mit.edu/fscq.html" target="_blank" rel="noopener">Project Page</a>
+              <a class="pill-link" href="https://github.com/mit-pdos/fscq" target="_blank" rel="noopener">Code (FSCQ)</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>Summary</summary>
+                <div class="pub-details-body">
+                  <p>
+                    Presents <strong>DFSCQ</strong>, a formally verified high-performance crash-safe file system built in Coq around a clean <em>metadata-prefix specification</em> using tree sequences, enabling deferred logging, group commit, and log-bypass optimizations with modular machine-checked crash-safety proofs.
+                  </p>
+                </div>
+              </details>
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-sosp17"><span data-copy-label>Copy</span></button>
+<pre id="bib-sosp17" class="bibtex-pre">@inproceedings{chen2017verifying,
+  author    = {Chen, Haogang and Chajed, Tej and Konradi, Alex and Wang, Stephanie and Ileri, Atalay Mert and Chlipala, Adam and Kaashoek, M. Frans and Zeldovich, Nickolai},
+  title     = {Verifying a High-Performance Crash-Safe File System Using a Tree Specification},
+  booktitle = {Proceedings of the 26th ACM Symposium on Operating Systems Principles (SOSP)},
+  year      = {2017},
+  pages     = {270--286},
+  doi       = {10.1145/3132747.3132776}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- ITCS 2016 -->
+          <article id="itcs16" class="pub-card" data-pub-card data-category="peer-reviewed" data-selected="false" data-topics="theory">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">ACM ITCS 2016</span>
+              <span class="badge badge-subtle">Conference</span>
+            </div>
+            <h3 class="pub-title">Mechanisms With Costly Knowledge</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span> and Silvio Micali</p>
+            <p class="pub-venue">Proceedings of the ACM Conference on Innovations in Theoretical Computer Science (ITCS), pp. 11–19, 2016. (M.Sc. Thesis, MIT)</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://doi.org/10.1145/2840728.2840742" target="_blank" rel="noopener">ACM DOI</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-itcs16"><span data-copy-label>Copy</span></button>
+<pre id="bib-itcs16" class="bibtex-pre">@inproceedings{ileri2016mechanisms,
+  author    = {Ileri, Atalay Mert and Micali, Silvio},
+  title     = {Mechanisms With Costly Knowledge},
+  booktitle = {Proceedings of the 2016 ACM Conference on Innovations in Theoretical Computer Science (ITCS)},
+  year      = {2016},
+  pages     = {11--19},
+  doi       = {10.1145/2840728.2840742}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- TCS 2015 -->
+          <article id="tcs15" class="pub-card" data-pub-card data-category="peer-reviewed" data-selected="false" data-topics="theory">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">Theoretical Computer Science 2015</span>
+              <span class="badge badge-subtle">Journal</span>
+            </div>
+            <h3 class="pub-title">A Simple Yet Time-Optimal and Linear-Space Algorithm for Shortest Unique Substring Queries</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, M. Oğuzhan Külekci, and Bojian Xu</p>
+            <p class="pub-venue">Theoretical Computer Science, 562, pp. 621–633, 2015.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://doi.org/10.1016/j.tcs.2014.11.004" target="_blank" rel="noopener">DOI</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-tcs15"><span data-copy-label>Copy</span></button>
+<pre id="bib-tcs15" class="bibtex-pre">@article{ileri2015simple,
+  author  = {Ileri, Atalay Mert and K{\"u}lekci, M. O{\u{g}}uzhan and Xu, Bojian},
+  title   = {A Simple Yet Time-Optimal and Linear-Space Algorithm for Shortest Unique Substring Queries},
+  journal = {Theoretical Computer Science},
+  volume  = {562},
+  pages   = {621--633},
+  year    = {2015},
+  doi     = {10.1016/j.tcs.2014.11.004}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- CPM 2014 -->
+          <article id="cpm14" class="pub-card" data-pub-card data-category="peer-reviewed" data-selected="false" data-topics="theory">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">CPM 2014</span>
+              <span class="badge badge-subtle">Conference</span>
+            </div>
+            <h3 class="pub-title">Shortest Unique Substring Query Revisited</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, M. Oğuzhan Külekci, and Bojian Xu</p>
+            <p class="pub-venue">Proceedings of the 25th Annual Symposium on Combinatorial Pattern Matching (CPM), pp. 172–181, 2014.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://doi.org/10.1007/978-3-319-07566-2_18" target="_blank" rel="noopener">Springer DOI</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-cpm14"><span data-copy-label>Copy</span></button>
+<pre id="bib-cpm14" class="bibtex-pre">@inproceedings{ileri2014shortest,
+  author    = {Ileri, Atalay Mert and K{\"u}lekci, M. O{\u{g}}uzhan and Xu, Bojian},
+  title     = {Shortest Unique Substring Query Revisited},
+  booktitle = {Proceedings of the 25th Annual Symposium on Combinatorial Pattern Matching (CPM)},
+  year      = {2014},
+  pages     = {172--181},
+  doi       = {10.1007/978-3-319-07566-2_18}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. Manuscripts Under Submission -->
+      <section class="pub-group" data-pub-group aria-labelledby="group-submission">
+        <h2 id="group-submission" class="pub-group-title">
+          <span>Manuscripts Under Submission</span>
+          <span class="pub-group-count" data-group-count>1 work</span>
+        </h2>
+
+        <div class="pub-list">
+          <article id="quest" class="pub-card" data-pub-card data-category="submission" data-selected="true" data-topics="quantum">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">Under Submission · 2026</span>
+              <span class="badge badge-selected">Selected</span>
+            </div>
+            <h3 class="pub-title">QuEST: Quantum Enhanced Multiparty Session Types</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Nobuko Yoshida, Angela Bao, and Tadayoshi Kamegai</p>
+            <p class="pub-venue">2026. Under submission; manuscript available upon request.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="mailto:atalay.ileri@cs.ox.ac.uk?subject=Manuscript%20request%3A%20QuEST">Request Manuscript</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>Summary</summary>
+                <div class="pub-details-body">
+                  <p>
+                    Develops the first Rocq mechanisation of a quantum process calculus and multiparty session type system, mechanising coinductive projection with full merging for the first time and proving soundness and completeness of operational correspondence between global and local types. Establishes session fidelity, deadlock-freedom, liveness, unique qubit ownership, qubit-register safety, and qubit-register minimality for well-typed programs; verifies five representative quantum protocols (including functional correctness of quantum teleportation and quantum gate teleportation) and corrects errors in prior quantum process literature.
+                  </p>
+                </div>
+              </details>
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-quest"><span data-copy-label>Copy</span></button>
+<pre id="bib-quest" class="bibtex-pre">@unpublished{ileri2026quest,
+  author = {Ileri, Atalay Mert and Yoshida, Nobuko and Bao, Angela and Kamegai, Tadayoshi},
+  title  = {{QuEST}: Quantum Enhanced Multiparty Session Types},
+  year   = {2026},
+  note   = {Under submission}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Preprints -->
+      <section class="pub-group" data-pub-group aria-labelledby="group-preprints">
+        <h2 id="group-preprints" class="pub-group-title">
+          <span>Preprints</span>
+          <span class="pub-group-count" data-group-count>5 works</span>
+        </h2>
+
+        <div class="pub-list">
+          <!-- Flavonoid Fusion -->
+          <article id="flavonoid" class="pub-card" data-pub-card data-category="preprint" data-selected="false" data-topics="logic-kg">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">arXiv · 2025</span>
+              <span class="badge badge-subtle">Preprint</span>
+            </div>
+            <h3 class="pub-title">Flavonoid Fusion: Creating a Knowledge Graph to Unveil the Interplay Between Food and Health</h3>
+            <p class="pub-authors">Aryan Singh Dalal, Yinglun Zhang, Duru Doğan, <span class="me">Atalay Mert Ileri</span>, and Hande Küçük McGinty</p>
+            <p class="pub-venue">arXiv:2510.06433, 2025.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://arxiv.org/abs/2510.06433" target="_blank" rel="noopener">arXiv:2510.06433</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-flavonoid"><span data-copy-label>Copy</span></button>
+<pre id="bib-flavonoid" class="bibtex-pre">@misc{dalal2025flavonoid,
+  author        = {Dalal, Aryan Singh and Zhang, Yinglun and Do{\u{g}}an, Duru and Ileri, Atalay Mert and McGinty, Hande K{\"u}{\c{c}}{\"u}k},
+  title         = {Flavonoid Fusion: Creating a Knowledge Graph to Unveil the Interplay Between Food and Health},
+  year          = {2025},
+  eprint        = {2510.06433},
+  archivePrefix = {arXiv}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- VEL Preprint -->
+          <article id="vel" class="pub-card" data-pub-card data-category="preprint" data-selected="true" data-topics="logic-kg">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">arXiv · 2024</span>
+              <span class="badge badge-selected">Selected</span>
+              <span class="badge badge-subtle">Preprint</span>
+            </div>
+            <h3 class="pub-title">VEL: A Formally Verified Reasoner for OWL2 EL Profile</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Nalen Rangarajan, Jack Cannell, and Hande McGinty</p>
+            <p class="pub-venue">arXiv:2412.08739, 2024.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://arxiv.org/abs/2412.08739" target="_blank" rel="noopener">arXiv:2412.08739</a>
+              <a class="pill-link" href="#vel-iswc">ISWC 2024 Poster</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>Summary</summary>
+                <div class="pub-details-body">
+                  <p>
+                    Presents <strong>VEL</strong>, the first formally verified reasoner for the &#x2130;&#x2112;<sup>++</sup> description logic underlying the OWL2&nbsp;EL profile, mechanised in Coq/Rocq with machine-checked soundness and completeness proofs and extracted into executable OCaml code. During formalisation, we uncovered and corrected errors in the completeness proof of an established reasoning algorithm.
+                  </p>
+                </div>
+              </details>
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-vel"><span data-copy-label>Copy</span></button>
+<pre id="bib-vel" class="bibtex-pre">@misc{ileri2024vel,
+  author        = {Ileri, Atalay Mert and Rangarajan, Nalen and Cannell, Jack and McGinty, Hande},
+  title         = {{VEL}: A Formally Verified Reasoner for {OWL2 EL} Profile},
+  year          = {2024},
+  eprint        = {2412.08739},
+  archivePrefix = {arXiv}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Column Stores -->
+          <article id="column20" class="pub-card" data-pub-card data-category="preprint" data-selected="false" data-topics="systems-security">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">arXiv · 2020</span>
+              <span class="badge badge-subtle">Preprint</span>
+            </div>
+            <h3 class="pub-title">Optimizing Query Predicates with Disjunctions for Column Stores</h3>
+            <p class="pub-authors">Albert Kim, <span class="me">Atalay Mert Ileri</span>, and Sam Madden</p>
+            <p class="pub-venue">arXiv:2002.00540, 2020.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://arxiv.org/abs/2002.00540" target="_blank" rel="noopener">arXiv:2002.00540</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-column20"><span data-copy-label>Copy</span></button>
+<pre id="bib-column20" class="bibtex-pre">@misc{kim2020optimizing,
+  author        = {Kim, Albert and Ileri, Atalay Mert and Madden, Sam},
+  title         = {Optimizing Query Predicates with Disjunctions for Column Stores},
+  year          = {2020},
+  eprint        = {2002.00540},
+  archivePrefix = {arXiv}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Coinami -->
+          <article id="coinami16" class="pub-card" data-pub-card data-category="preprint" data-selected="false" data-topics="systems-security">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">arXiv · 2016</span>
+              <span class="badge badge-subtle">Preprint</span>
+            </div>
+            <h3 class="pub-title">Coinami: A Cryptocurrency with DNA Sequence Alignment as Proof-of-Work</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, Halil I. Ozercan, Alper Gundogdu, Ahmet K. Senol, M. Yusuf Ozkaya, and Can Alkan</p>
+            <p class="pub-venue">arXiv:1602.03031, 2016.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://arxiv.org/abs/1602.03031" target="_blank" rel="noopener">arXiv:1602.03031</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-coinami16"><span data-copy-label>Copy</span></button>
+<pre id="bib-coinami16" class="bibtex-pre">@misc{ileri2016coinami,
+  author        = {Ileri, Atalay Mert and Ozercan, Halil I. and Gundogdu, Alper and Senol, Ahmet K. and Ozkaya, M. Yusuf and Alkan, Can},
+  title         = {Coinami: A Cryptocurrency with {DNA} Sequence Alignment as Proof-of-Work},
+  year          = {2016},
+  eprint        = {1602.03031},
+  archivePrefix = {arXiv}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- Longest Repeat Queries -->
+          <article id="repeat15" class="pub-card" data-pub-card data-category="preprint" data-selected="false" data-topics="theory">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">arXiv · 2015</span>
+              <span class="badge badge-subtle">Preprint</span>
+            </div>
+            <h3 class="pub-title">On Longest Repeat Queries</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span>, M. Oğuzhan Külekci, and Bojian Xu</p>
+            <p class="pub-venue">arXiv:1501.06259, 2015.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://arxiv.org/abs/1501.06259" target="_blank" rel="noopener">arXiv:1501.06259</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-repeat15"><span data-copy-label>Copy</span></button>
+<pre id="bib-repeat15" class="bibtex-pre">@misc{ileri2015longest,
+  author        = {Ileri, Atalay Mert and K{\"u}lekci, M. O{\u{g}}uzhan and Xu, Bojian},
+  title         = {On Longest Repeat Queries},
+  year          = {2015},
+  eprint        = {1501.06259},
+  archivePrefix = {arXiv}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Refereed Posters -->
+      <section class="pub-group" data-pub-group aria-labelledby="group-posters">
+        <h2 id="group-posters" class="pub-group-title">
+          <span>Refereed Posters</span>
+          <span class="pub-group-count" data-group-count>1 work</span>
+        </h2>
+
+        <div class="pub-list">
+          <article id="vel-iswc" class="pub-card" data-pub-card data-category="poster" data-selected="false" data-topics="logic-kg">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">ISWC 2024 Poster Track</span>
+              <span class="badge badge-subtle">Poster</span>
+            </div>
+            <h3 class="pub-title">VEL: A Formally Verified Reasoner for &#x2130;&#x2112;<sup>++</sup> Description Logic</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span> and Hande McGinty</p>
+            <p class="pub-venue">International Semantic Web Conference (ISWC), Poster Track, CEUR-WS Vol. 3828, 2024.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://ceur-ws.org/Vol-3828/paper22.pdf" target="_blank" rel="noopener">CEUR-WS PDF</a>
+              <a class="pill-link" href="https://arxiv.org/abs/2412.08739" target="_blank" rel="noopener">Full Preprint</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>Abstract</summary>
+                <div class="pub-details-body">
+                  <p>
+                    Over the past two decades, the Web Ontology Language (OWL) has been instrumental in advancing the development of ontologies and knowledge graphs, providing a structured framework that enhances the semantic integration of data. However, the reliability of deductive reasoning within these systems remains challenging, as evidenced by inconsistencies among popular reasoners in competitions. This evidence underscores the limitations of current testing-based methodologies, particularly in high-stakes domains such as healthcare. To mitigate these issues, in this study, we have developed VEL, a formally verified &#x2130;&#x2112;<sup>++</sup> reasoner equipped with machine-checkable correctness proofs that ensure the validity of outputs across all possible inputs. This formalization, based on the algorithm of Baader et al., has been transformed into executable OCaml code using the Coq proof assistant’s extraction capabilities. In addition to producing a correct implementation, our work uncovered two errors in the published completeness proof that required a modification to the original algorithm.
+                  </p>
+                </div>
+              </details>
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-vel-iswc"><span data-copy-label>Copy</span></button>
+<pre id="bib-vel-iswc" class="bibtex-pre">@inproceedings{ileri2024velposter,
+  author    = {Ileri, Atalay Mert and McGinty, Hande},
+  title     = {{VEL}: A Formally Verified Reasoner for {$\mathcal{EL}^{++}$} Description Logic},
+  booktitle = {Proceedings of the ISWC 2024 Posters, Demos and Industry Tracks},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {3828},
+  year      = {2024},
+  url       = {https://ceur-ws.org/Vol-3828/paper22.pdf}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Doctoral Dissertation -->
+      <section class="pub-group" data-pub-group aria-labelledby="group-dissertation">
+        <h2 id="group-dissertation" class="pub-group-title">
+          <span>Doctoral Dissertation</span>
+          <span class="pub-group-count" data-group-count>1 work</span>
+        </h2>
+
+        <div class="pub-list">
+          <article id="phd" class="pub-card" data-pub-card data-category="dissertation" data-selected="false" data-topics="systems-security">
+            <div class="pub-meta-top">
+              <span class="badge badge-venue">MIT Ph.D. Dissertation · 2023</span>
+            </div>
+            <h3 class="pub-title">Verifying Confidentiality Under Nondeterminism for Storage Systems</h3>
+            <p class="pub-authors"><span class="me">Atalay Mert Ileri</span></p>
+            <p class="pub-venue">Ph.D. Dissertation, Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology, 2023. Advisors: Prof. M. Frans Kaashoek and Prof. Nickolai Zeldovich.</p>
+            <div class="pub-links">
+              <a class="pill-link" href="https://dspace.mit.edu/handle/1721.1/150298" target="_blank" rel="noopener">MIT DSpace</a>
+              <a class="pill-link" href="https://github.com/Atalay-Ileri/ConFrm" target="_blank" rel="noopener">Code (ConFrm)</a>
+            </div>
+            <div class="pub-extras">
+              <details class="pub-details">
+                <summary>BibTeX</summary>
+                <div class="bibtex-wrap">
+                  <button type="button" class="copy-btn" data-copy-target="bib-phd"><span data-copy-label>Copy</span></button>
+<pre id="bib-phd" class="bibtex-pre">@phdthesis{ileri2023verifying,
+  author = {Ileri, Atalay Mert},
+  title  = {Verifying Confidentiality Under Nondeterminism for Storage Systems},
+  school = {Massachusetts Institute of Technology},
+  year   = {2023},
+  url    = {https://dspace.mit.edu/handle/1721.1/150298}
+}</pre>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="empty-state" data-pub-empty hidden>
+        <p>No publications match the current filter criteria.</p>
+        <button type="button" class="btn btn-secondary" data-pub-reset>Reset filters</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Atalay Mert Ileri · Oxford, United Kingdom</span>
+      <div class="footer-links">
+        <a href="mailto:atalay.ileri@cs.ox.ac.uk">Email</a>
+        <a href="https://scholar.google.com/citations?user=yFBlI9EAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://dblp.org/pid/139/0607.html" target="_blank" rel="noopener">DBLP</a>
+        <a href="https://orcid.org/0009-0002-3610-4963" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://github.com/pseudohuman92" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/atalay-mert-ileri/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

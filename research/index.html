@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Research — Atalay Mert Ileri</title>
+  <meta name="description" content="Research program and verified systems by Dr. Atalay Mert Ileri: QuEST quantum multiparty session types, VEL verified OWL2 EL reasoner, ConFrm/RDNI probabilistic confidentiality, DiskSec/SFSCQ, and DFSCQ." />
+  <link rel="canonical" href="https://atalaymertileri.github.io/research/" />
+
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="shortcut icon" href="../images/favicon.ico" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <script>
+    try {
+      const t = localStorage.getItem('theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    } catch (_) {}
+  </script>
+
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="sr-only" aria-live="polite" data-live-status></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="../">
+        <span class="brand-monogram" aria-hidden="true">AI</span>
+        <span>Atalay Mert Ileri</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav class="site-nav" aria-label="Primary navigation" data-site-nav>
+          <a href="../">About</a>
+          <a href="../research/" aria-current="page">Research</a>
+          <a href="../publications/">Publications</a>
+          <a href="../teaching/">Teaching</a>
+          <a href="../cv/">CV</a>
+        </nav>
+
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <header class="page-header">
+      <span class="section-kicker">Research Program</span>
+      <h1 class="page-title">Formally Verified Foundations for Safe Distributed &amp; Quantum Computing</h1>
+      <p class="page-lead">
+        Software can pass every test and still leak confidential data, violate a communication protocol, or mishandle a shared resource. I develop mathematical specifications, behavioural type systems, and verification abstractions in Rocq that make difficult safety and confidentiality properties tractable to prove and preserve down to executable implementations.
+      </p>
+    </header>
+
+    <!-- 3-Layer Research Roadmap Diagram -->
+    <section aria-labelledby="roadmap-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Architectural Vision</span>
+          <h2 id="roadmap-heading" class="section-title">From Formal Specifications to Verified Executable Systems</h2>
+        </div>
+      </div>
+
+      <p style="max-width: 72ch;">
+        Across storage systems, deductive reasoning engines, and distributed quantum protocols, my research follows a unified three-layer methodology: craft clean formal specifications, decompose verification through compositional mechanised abstractions in Rocq, and preserve those guarantees down to executable artifacts.
+      </p>
+
+      <div class="stack-diagram" role="region" aria-label="Three-layer verification roadmap">
+        <div class="stack-layer">
+          <div class="stack-layer-head">
+            <span class="stack-layer-title">1. Protocol, Control-Flow &amp; Security Specifications</span>
+            <span class="stack-layer-tag">Layer 01 · Formal Models</span>
+          </div>
+          <div class="stack-grid">
+            <div class="stack-col">
+              <span class="stack-col-label past">Established Foundations</span>
+              <p>Multiparty session types for quantum protocols (<strong>QuEST</strong>), probabilistic confidentiality without explicit probabilities (<strong>RDNI</strong>), and sealed-block access specifications (<strong>DiskSec</strong>).</p>
+            </div>
+            <div class="stack-col">
+              <span class="stack-col-label future">Ongoing &amp; Future Directions</span>
+              <p><strong>Coherent quantum control flow</strong> (<em>superposition of protocols</em>) and <strong>quantum probabilistic confidentiality</strong> for hybrid quantum–classical networks.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-connector" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m0 0 5-5m-5 5-5-5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m0 0 5-5m-5 5-5-5"/></svg>
+        </div>
+
+        <div class="stack-layer layer-mid">
+          <div class="stack-layer-head">
+            <span class="stack-layer-title">2. Mechanised Verification, Refinement &amp; Composition (Rocq)</span>
+            <span class="stack-layer-tag">Layer 02 · Proof Abstractions</span>
+          </div>
+          <div class="stack-grid">
+            <div class="stack-col">
+              <span class="stack-col-label past">Established Foundations</span>
+              <p>First mechanised coinductive projection with full merging (<strong>QuEST</strong>), modular oracle refinement across abstraction layers (<strong>ConFrm</strong>), and machine-checked soundness/completeness proofs (<strong>VEL</strong>).</p>
+            </div>
+            <div class="stack-col">
+              <span class="stack-col-label future">Ongoing &amp; Future Directions</span>
+              <p><strong>Compositional protocol verification</strong> and <strong>correctness- &amp; confidentiality-preserving translations</strong> linking high-level typed protocols to low-level network instructions.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-connector" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m0 0 5-5m-5 5-5-5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m0 0 5-5m-5 5-5-5"/></svg>
+        </div>
+
+        <div class="stack-layer">
+          <div class="stack-layer-head">
+            <span class="stack-layer-title">3. Executable Distributed &amp; Quantum Network Implementations</span>
+            <span class="stack-layer-tag">Layer 03 · Verified Artifacts</span>
+          </div>
+          <div class="stack-grid">
+            <div class="stack-col">
+              <span class="stack-col-label past">Established Foundations</span>
+              <p>Verified crash-safe confidential file systems extracted to Haskell/FUSE (<strong>SFSCQ</strong>, <strong>ConFs</strong>) and verified OWL2&nbsp;EL description logic reasoner extracted to OCaml (<strong>VEL</strong>).</p>
+            </div>
+            <div class="stack-col">
+              <span class="stack-col-label future">Ongoing &amp; Future Directions</span>
+              <p><strong>Mechanised operational semantics for NetQASM</strong> and verified implementations of quantum gate teleportation, routing, and security protocols.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Research Projects -->
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Verified Systems &amp; Frameworks</span>
+          <h2 id="projects-heading" class="section-title">Selected Research Projects</h2>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-meta">
+            <span class="badge badge-venue">University of Oxford · 2025–2026</span>
+            <span class="badge badge-selected">Under Submission</span>
+          </div>
+          <h3>QuEST: Quantum-Enhanced Multiparty Session Types</h3>
+          <p>
+            Distributed quantum computing overcomes single-processor scaling limits by coordinating spatially separated quantum devices, but programming these networks requires simultaneously respecting multiparty protocol safety and the no-cloning constraints of quantum information.
+          </p>
+          <p>
+            In <strong>QuEST</strong> (with Nobuko Yoshida, Angela Bao, and Tadayoshi Kamegai), I led the first Rocq mechanisation of a quantum process calculus and multiparty session type system—including the first mechanisation of coinductive projection with full merging and operational correspondence between global and local types. Well-typed QuEST programs guarantee session fidelity, deadlock-freedom, liveness, unique qubit ownership, qubit-register safety, and qubit-register minimality. We verified five representative quantum protocols—including functional correctness of quantum teleportation and quantum gate teleportation—and uncovered and corrected errors in prior quantum process literature.
+          </p>
+          <div class="project-metrics">
+            <span class="metric-chip">First Rocq mechanised quantum MPST</span>
+            <span class="metric-chip">Coinductive projection + full merging</span>
+            <span class="metric-chip">5 verified quantum protocols</span>
+            <span class="metric-chip">Gate teleportation correctness</span>
+          </div>
+          <div class="project-footer">
+            <a class="pill-link" href="../publications/#quest">Publication Entry</a>
+            <a class="pill-link" href="mailto:atalay.ileri@cs.ox.ac.uk?subject=Manuscript%20request%3A%20QuEST">Request Manuscript</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="badge badge-venue">Kansas State · 2024</span>
+            <span class="badge badge-subtle">ISWC Poster + arXiv</span>
+          </div>
+          <h3>VEL: Formally Verified Description Logic Reasoning</h3>
+          <p>
+            Semantic web ontologies and neurosymbolic AI systems rely on description logic reasoners, yet competition benchmarks have repeatedly revealed silent inconsistencies among widely used implementations.
+          </p>
+          <p>
+            I designed and led the Rocq mechanisation of <strong>VEL</strong>, the first formally verified reasoner for the &#x2130;&#x2112;<sup>++</sup> description logic underlying the OWL2&nbsp;EL profile, extracted to executable OCaml. During verification, we discovered two errors in the published completeness proof of an established algorithm, modified the algorithm, and established machine-checked soundness and completeness.
+          </p>
+          <div class="project-metrics">
+            <span class="metric-chip">Rocq &rarr; OCaml extraction</span>
+            <span class="metric-chip">Soundness &amp; completeness proved</span>
+            <span class="metric-chip">2 published proof errors fixed</span>
+          </div>
+          <div class="project-footer">
+            <a class="pill-link" href="https://arxiv.org/abs/2412.08739" target="_blank" rel="noopener">arXiv:2412.08739</a>
+            <a class="pill-link" href="https://ceur-ws.org/Vol-3828/paper22.pdf" target="_blank" rel="noopener">ISWC Poster</a>
+            <a class="pill-link" href="../publications/#vel">BibTeX</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="badge badge-venue">MIT PDOS · CSF 2024</span>
+            <span class="badge badge-subtle">Ph.D. Dissertation</span>
+          </div>
+          <h3>ConFrm &amp; ConFs: Probabilistic Confidentiality Under Nondeterminism</h3>
+          <p>
+            Even when a storage system's set of possible behaviours is independent of secrets, nondeterministic crashes and recovery paths can leak confidential information through secret-dependent outcome probabilities.
+          </p>
+          <p>
+            I introduced <em>Relatively Deterministic Noninfluence</em> (<strong>RDNI</strong>), which models nondeterminism explicitly via oracles so developers can establish probabilistic confidentiality guarantees without explicit probability reasoning. Built in Rocq, <strong>ConFrm</strong> provides modular oracle refinement across abstraction layers, instantiated in <strong>ConFs</strong>—the first crash-safe file system verified under termination-insensitive RDNI (extracted to Haskell).
+          </p>
+          <div class="project-metrics">
+            <span class="metric-chip">RDNI probability preservation</span>
+            <span class="metric-chip">Modular oracle refinement</span>
+            <span class="metric-chip">9.2&times; proof-to-code ratio</span>
+          </div>
+          <div class="project-footer">
+            <a class="pill-link" href="https://ieeexplore.ieee.org/document/10664216" target="_blank" rel="noopener">IEEE CSF 2024</a>
+            <a class="pill-link" href="https://github.com/Atalay-Ileri/ConFrm" target="_blank" rel="noopener">GitHub (ConFrm)</a>
+            <a class="pill-link" href="https://dspace.mit.edu/handle/1721.1/150298" target="_blank" rel="noopener">MIT Ph.D. Thesis</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="badge badge-venue">MIT PDOS · OSDI 2018</span>
+          </div>
+          <h3>DiskSec &amp; SFSCQ: Verified Confidentiality in a File System</h3>
+          <p>
+            Confidentiality is a hyperproperty relating pairs of executions, making direct proofs over realistic storage stacks prohibitively complex.
+          </p>
+          <p>
+            I developed <strong>DiskSec</strong>, a Coq/Rocq proof technique built around <em>sealed blocks</em> that reduces relational confidentiality reasoning to trace checks over single executions while separating security from functional correctness. Extending DFSCQ into <strong>SFSCQ</strong>—the first crash-safe executable (Haskell/FUSE) file system with machine-checked confidentiality proofs—required only 1,900 lines of confidentiality reasoning atop 35,000 lines of functional proofs.
+          </p>
+          <div class="project-metrics">
+            <span class="metric-chip">Sealed-block abstraction</span>
+            <span class="metric-chip">1,900 LoC security proof</span>
+            <span class="metric-chip">Executable Haskell / FUSE</span>
+          </div>
+          <div class="project-footer">
+            <a class="pill-link" href="https://www.usenix.org/conference/osdi18/presentation/ileri" target="_blank" rel="noopener">USENIX OSDI 2018</a>
+            <a class="pill-link" href="https://github.com/mit-pdos/fscq/tree/security" target="_blank" rel="noopener">GitHub (SFSCQ)</a>
+            <a class="pill-link" href="../publications/#osdi18">BibTeX</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="badge badge-venue">MIT PDOS · SOSP 2017</span>
+          </div>
+          <h3>DFSCQ: High-Performance Crash-Safe File System</h3>
+          <p>
+            Bridging rigorous formal verification with realistic storage performance requires specifications that permit asynchronous optimizations like deferred logging, group commit, and log-bypass writes without exposing low-level disk details.
+          </p>
+          <p>
+            As part of the MIT PDOS team, I contributed to formally verifying <strong>DFSCQ</strong> around clean tree-sequence metadata-prefix specifications in Coq, enabling modular machine-checked crash-safety proofs for high-performance file systems and laying the foundation for SFSCQ.
+          </p>
+          <div class="project-metrics">
+            <span class="metric-chip">Tree-sequence specifications</span>
+            <span class="metric-chip">Deferred logging &amp; fsync</span>
+            <span class="metric-chip">Verified in Coq</span>
+          </div>
+          <div class="project-footer">
+            <a class="pill-link" href="https://doi.org/10.1145/3132747.3132776" target="_blank" rel="noopener">ACM SOSP 2017</a>
+            <a class="pill-link" href="https://pdos.csail.mit.edu/fscq.html" target="_blank" rel="noopener">PDOS Project Page</a>
+            <a class="pill-link" href="https://github.com/mit-pdos/fscq" target="_blank" rel="noopener">GitHub (FSCQ)</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Future Research Directions -->
+    <section class="section" aria-labelledby="future-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Future Directions</span>
+          <h2 id="future-heading" class="section-title">Towards a Verified Quantum Internet</h2>
+        </div>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="card">
+          <span class="pillar-num">DIRECTION 01</span>
+          <h3>Quantum Control Flow &amp; Superposition of Protocols</h3>
+          <p>
+            Extending distributed quantum process calculi and session type systems to support coherent branching on qubits without measurement—enabling protocols where participant roles themselves vary across coherent branches while preserving quantum coherence, protocol conformance, and decidable type checking.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="pillar-num">DIRECTION 02</span>
+          <h3>Formal Semantics &amp; Compilation for NetQASM</h3>
+          <p>
+            Developing a mechanised operational semantics in Rocq for <strong>NetQASM</strong>, a low-level instruction set for quantum network applications, and proving correctness- and protocol-safety-preserving translations from high-level typed quantum processes down to executable network instructions.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="pillar-num">DIRECTION 03</span>
+          <h3>Quantum Probabilistic Confidentiality</h3>
+          <p>
+            Generalizing RDNI and oracle refinement to hybrid quantum–classical networks—where inherently probabilistic quantum measurements interact with classical control scheduling and shared entanglement buffers—to verify isolation and confidentiality across untrusted network infrastructure.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Atalay Mert Ileri · Oxford, United Kingdom</span>
+      <div class="footer-links">
+        <a href="mailto:atalay.ileri@cs.ox.ac.uk">Email</a>
+        <a href="https://scholar.google.com/citations?user=yFBlI9EAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://dblp.org/pid/139/0607.html" target="_blank" rel="noopener">DBLP</a>
+        <a href="https://orcid.org/0009-0002-3610-4963" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://github.com/pseudohuman92" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/atalay-mert-ileri/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
