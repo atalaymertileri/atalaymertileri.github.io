@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://atalaymertileri.github.io/sitemap.xml
+Sitemap: https://atalaymertileri.com/sitemap.xml

@@ -1,6 +1,6 @@
 # Atalay Mert Ileri — Personal Academic Website
 
-Source repository for [atalaymertileri.github.io](https://atalaymertileri.github.io/).
+Source repository for [atalaymertileri.com](https://atalaymertileri.com/).
 
 Built as a lightweight, dependency-free static site (HTML5, modern CSS, vanilla JS) deployed directly via GitHub Pages (`.nojekyll`), with light/dark mode, print-friendly CV styling, filterable publications with BibTeX copy, and preserved legacy redirects.
 
